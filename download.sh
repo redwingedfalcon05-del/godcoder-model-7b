@@ -8,5 +8,5 @@ echo "==> Building godcoder-7b with the godcoder identity..."
 ollama create godcoder-7b -f Modelfile
 echo ""
 echo "Done! Run it standalone:        ollama run godcoder-7b"
-echo "Or pull the published model:    ollama run redwingedfalcon05-del/godcoder-7b"
+echo "Or pull the published model:    ollama run redwingedfalcon05/godcoder-7b"
 echo "Use it in godcoder Web:         set OLLAMA_MODEL=godcoder-7b in your .env"
