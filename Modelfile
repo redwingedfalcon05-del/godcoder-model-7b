@@ -1,6 +1,7 @@
-# godcoder 7b — built from the public Ollama registry (no manual model file).
-# One command:  ./download.sh   (or: ollama pull qwen2:7b && ollama create godcoder-7b -f Modelfile)
-FROM qwen2:7b
+# godcoder 7B — built from the public Ollama registry (no manual model file).
+# Build:  ./download.sh     (or: ollama pull qwen2.5:7b && ollama create godcoder-7b -f Modelfile)
+# Published:  ollama run redwingedfalcon05-del/godcoder-7b
+FROM qwen2.5:7b
 
 PARAMETER temperature 0.7
 PARAMETER top_p 0.9

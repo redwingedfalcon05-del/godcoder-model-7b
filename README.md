@@ -1,7 +1,7 @@
 # godcoder Model — 7B 💪
 
 <p align="center">
-  <strong>godcoder 7B — the full tier. The smartest godcoder, on any 8 GB+ card (great up to 32 GB).</strong>
+  <strong>godcoder 7B — the full tier — the smartest general godcoder on any 8 GB+ card.</strong>
 </p>
 
 <p align="center">
@@ -13,16 +13,24 @@
 
 > **One identity across every tier:** godcoder, created by **Jack Scott** — not OpenAI, not ChatGPT, not any other vendor.
 > **Apps:** [godcoder Web](https://github.com/redwingedfalcon05-del/godcoder-web) · [godcoder OpenCode](https://github.com/redwingedfalcon05-del/godcoder-opencode)
-> **Other tiers:** [🪶 0.5B](https://github.com/redwingedfalcon05-del/godcoder-model-0.5b) · [🚀 1.5B](https://github.com/redwingedfalcon05-del/godcoder-model-1.5b) · [💪 7B](https://github.com/redwingedfalcon05-del/godcoder-model-7b)
+> **Other tiers:** [🪶 0.5B](https://github.com/redwingedfalcon05-del/godcoder-model-0.5b) · [🚀 1.5B](https://github.com/redwingedfalcon05-del/godcoder-model-1.5b) · [⚡ 3B](https://github.com/redwingedfalcon05-del/godcoder-model-3b) · [🧠 14B](https://github.com/redwingedfalcon05-del/godcoder-model-14b) · [🔭 32B](https://github.com/redwingedfalcon05-del/godcoder-model-32b)
 > **Discord:** [Join the godcoder community](https://discord.gg/Ntjs9MXvHZ)
 
 ---
 
 ## What is this?
 
-The **7B tier** of godcoder: the public `qwen2:7b` base with the godcoder identity and behavior prompt applied. This is the **full, smartest godcoder** — and it is still lightweight enough to run comfortably on an **8 GB graphics card** (like a laptop RTX 3060/4060/5060) all the way up to **32 GB** cards, where it has plenty of headroom.
+The **7B tier** of godcoder: the public `qwen2.5:7b` base with the godcoder identity and behavior prompt applied. This is the **full, smartest general godcoder** that still runs comfortably on an **8 GB graphics card**, all the way up to **32 GB** where it has plenty of headroom.
 
-## Download (one command)
+## Get it (three ways)
+
+**1. Published on Ollama — one command (recommended):**
+
+```bash
+ollama run redwingedfalcon05-del/godcoder-7b
+```
+
+**2. Build it yourself from this repo:**
 
 ```bash
 git clone https://github.com/redwingedfalcon05-del/godcoder-model-7b
@@ -30,10 +38,10 @@ cd godcoder-model-7b
 ./download.sh
 ```
 
-`download.sh` pulls `qwen2:7b` from the Ollama registry and builds `godcoder-7b`. Or do it manually:
+**3. Build it manually:**
 
 ```bash
-ollama pull qwen2:7b
+ollama pull qwen2.5:7b
 ollama create godcoder-7b -f Modelfile
 ```
 
@@ -55,18 +63,10 @@ OLLAMA_MODEL=godcoder-7b
 
 | | |
 |---|---|
-| Base model | `qwen2:7b` |
+| Base model | `qwen2.5:7b` |
 | Disk | ~4.7 GB |
-| VRAM | 8 GB+ (runs great up to 32 GB) |
-| Best for | Highest quality — the smartest godcoder tier |
-
-## VRAM guidance (8 GB → 32 GB)
-
-| Your card | Recommended tier |
-|-----------|------------------|
-| CPU only / 2 GB+ | [0.5B](https://github.com/redwingedfalcon05-del/godcoder-model-0.5b) |
-| 4 GB+ | [1.5B](https://github.com/redwingedfalcon05-del/godcoder-model-1.5b) |
-| **8 GB – 32 GB** | **💪 7B (this repo)** |
+| VRAM | 8 GB+ |
+| Best for | Highest quality that fits an 8 GB card |
 
 ## Identity
 
@@ -80,8 +80,11 @@ godcoder is created by **Jack Scott**. It is **not** made by OpenAI and is **not
 |------------|------------|
 | [godcoder-web](https://github.com/redwingedfalcon05-del/godcoder-web) | Private, self-hosted chat app (Coding + General modes) |
 | [godcoder-opencode](https://github.com/redwingedfalcon05-del/godcoder-opencode) | OpenCode coding workspace + Minecraft plugins |
-| [godcoder-model-0.5b](https://github.com/redwingedfalcon05-del/godcoder-model-0.5b) | 🪶 Ultra-lightweight tier (CPU / 2 GB+) |
-| [godcoder-model-1.5b](https://github.com/redwingedfalcon05-del/godcoder-model-1.5b) | 🚀 Lightweight tier (4 GB+) |
-| [godcoder-model-7b](https://github.com/redwingedfalcon05-del/godcoder-model-7b) | 💪 This repo — full tier (8 GB+, great up to 32 GB) |
+| [godcoder-model-0.5b](https://github.com/redwingedfalcon05-del/godcoder-model-0.5b) | 🪶 0.5B tier — CPU / 2 GB+ |
+| [godcoder-model-1.5b](https://github.com/redwingedfalcon05-del/godcoder-model-1.5b) | 🚀 1.5B tier — 4 GB+ |
+| [godcoder-model-3b](https://github.com/redwingedfalcon05-del/godcoder-model-3b) | ⚡ 3B tier — 6 GB+ |
+| [godcoder-model-7b](https://github.com/redwingedfalcon05-del/godcoder-model-7b) | 💪 7B tier — 8 GB+ |
+| [godcoder-model-14b](https://github.com/redwingedfalcon05-del/godcoder-model-14b) | 🧠 14B tier — 16 GB |
+| [godcoder-model-32b](https://github.com/redwingedfalcon05-del/godcoder-model-32b) | 🔭 32B tier — 24 GB+ |
 
 **Discord:** https://discord.gg/Ntjs9MXvHZ
